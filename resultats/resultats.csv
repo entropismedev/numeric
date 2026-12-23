@@ -1,0 +1,4 @@
+troncon;vitesse_m_s;reynolds;regime;f;lineaire_m;singuliere_m
+Aspiration;0.6631;52839.8647;turbulent;0.0226;0.0379;0.056
+Refoulement;1.0045;65033.6796;turbulent;0.0223;0.7928;0.216
+Distribution;1.6977;84543.7835;turbulent;0.0222;1.9585;0.5288

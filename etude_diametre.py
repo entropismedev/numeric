@@ -3,7 +3,7 @@
 import fonctions as fc
 from main import DEBIT, DENIVELE, DOSSIER, RENDEMENT, RHO, calculer_troncon, lire_reseau
 
-DIAMETRES_MM = [40, 50, 65, 80, 100]
+DIAMETRES_MM = [40, 50, 65, 80, 100, 125]
 
 
 def perte_totale(troncon):

@@ -1,6 +1,6 @@
 # Calcul des pertes de charge d'un réseau hydraulique
 
-Auteur : à compléter (2e année)
+Auteur : Quentin Hermant, 2e année
 
 ## Contexte
 

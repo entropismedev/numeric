@@ -4,7 +4,7 @@ Auteur : Quentin Hermant, 2e année
 
 ## Contexte
 
-Une pompe transfère de l'eau à 20 °C entre deux réservoirs, à travers trois
+Une pompe transfère de l'eau à 20 °C entre deux réservoirs, à travers quatre
 tronçons de conduite en acier. Pour choisir la pompe, il faut connaître les
 pertes de charge du réseau. Le cas étudié est fictif : les données ont été
 choisies pour l'exercice.
@@ -67,11 +67,12 @@ python -m unittest
 | Aspiration (DN 80) | 0,66 | 52 840 | 0,04 | 0,06 |
 | Refoulement (DN 65) | 1,00 | 65 034 | 0,79 | 0,22 |
 | Distribution (DN 50) | 1,70 | 84 544 | 1,96 | 0,53 |
+| Raccordement (DN 65) | 1,00 | 65 034 | 0,21 | 0,09 |
 
-- Pertes de charge totales : 3,59 m
-- Hauteur manométrique : 11,59 m
-- Puissance absorbée : 582 W
+- Pertes de charge totales : 3,89 m
+- Hauteur manométrique : 11,89 m
+- Puissance absorbée : 597 W
 
-La distribution représente environ 70 % des pertes. Passer ce tronçon de
-50 à 65 mm réduit la puissance à 493 W, soit environ 15 % de moins. Au-delà
+La distribution représente environ 64 % des pertes. Passer ce tronçon de
+50 à 65 mm réduit la puissance à 508 W, soit environ 15 % de moins. Au-delà
 de 65 mm, le gain devient faible.
